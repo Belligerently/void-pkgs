@@ -26,19 +26,21 @@
 body { margin: 0; border-top: 4px solid var(--void-green); background: var(--background); color: var(--ink); }
 a { color: var(--link); text-underline-offset: .2em; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
-h1, h2, p { margin: 0; }
+h1, h2, h3, p { margin: 0; }
 h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); letter-spacing: -.04em; line-height: 1.12; overflow-wrap: anywhere; }
-h2 { font-size: 1.06rem; }
+h2, h3 { font-size: 1.06rem; }
 code, pre { font-family: ui-monospace, Consolas, monospace; }
 .shell { width: min(960px, calc(100% - 2rem)); margin-inline: auto; padding-block: clamp(2rem, 6vw, 4rem); }
 .catalog h1 { margin-bottom: 1.5rem; }
+.catalog-section { margin-top: 1.5rem; }
+.catalog-section > h2 { margin-bottom: .65rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: .8rem; }
 .repo-card { display: grid; align-content: start; gap: .65rem; padding: 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); }
 .cards .repo-card { position: relative; grid-template-rows: auto 1fr auto; }
 .cards .repo-card:hover, .cards .repo-card:focus-within { border-color: var(--void-green); }
-.cards h2 a { text-decoration: none; }
-.cards h2 a:hover { text-decoration: underline; }
-.cards h2 a::after { content: ""; position: absolute; inset: 0; }
+.cards :is(h2, h3) a { text-decoration: none; }
+.cards :is(h2, h3) a:hover { text-decoration: underline; }
+.cards :is(h2, h3) a::after { content: ""; position: absolute; inset: 0; }
 .repo-card p, .intro { color: var(--muted); font-size: .92rem; }
 .repo-card .metadata { font-size: .78rem; }
 .back { display: inline-block; margin-bottom: 1.35rem; font-size: .88rem; }

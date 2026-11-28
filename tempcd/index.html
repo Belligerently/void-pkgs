@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TempCD · Belligerently’s Apps</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/copy.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="../">Belligerently’s Apps</a>
+    <header class="detail-head">
+      <h1>TempCD</h1>
+      <p class="intro">Visit a directory for one interactive command and return before the next prompt.</p>
+    </header>
+    <div class="details">
+      <section class="repo-card">
+        <h2>Install from source</h2>
+        <p>Requires Rust and Cargo 1.74 or newer, plus Nushell or Zsh.</p>
+        <div class="command"><pre><code id="install-tempcd">git clone https://github.com/Belligerently/TempCD.git
+cd TempCD
+cargo install --path . --locked</code></pre><button class="copy" type="button" data-copy="install-tempcd" hidden>Copy</button></div>
+        <p>Make sure Cargo’s bin directory, usually <code>~/.cargo/bin</code>, is on your PATH.</p>
+        <div class="links"><a href="https://github.com/Belligerently/TempCD/archive/refs/heads/main.zip">Download source ZIP</a>
+        <a href="https://github.com/Belligerently/TempCD">GitHub repository</a></div>
+      </section>
+      <section class="repo-card">
+        <h2>Set up Nushell</h2>
+        <p>Run this once in Nushell to generate the integration:</p>
+        <div class="command"><pre><code id="init-nushell">^tcd init nu | save --force ($nu.default-config-dir | path join &#x27;tcd.nu&#x27;)</code></pre><button class="copy" type="button" data-copy="init-nushell" hidden>Copy</button></div>
+        <p>Add this line to <code>config.nu</code>, then open a new shell:</p>
+        <div class="command"><pre><code id="load-nushell">source ($nu.default-config-dir | path join &#x27;tcd.nu&#x27;)</code></pre><button class="copy" type="button" data-copy="load-nushell" hidden>Copy</button></div>
+      </section>
+      <section class="repo-card">
+        <h2>Set up Zsh</h2>
+        <p>Add this line to <code>~/.zshrc</code>, then open a new shell:</p>
+        <div class="command"><pre><code id="init-zsh">eval &quot;$(command tcd init zsh)&quot;</code></pre><button class="copy" type="button" data-copy="init-zsh" hidden>Copy</button></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

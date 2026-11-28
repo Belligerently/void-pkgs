@@ -41,7 +41,9 @@ code, pre { font-family: ui-monospace, Consolas, monospace; }
 .cards :is(h2, h3) a { text-decoration: none; }
 .cards :is(h2, h3) a:hover { text-decoration: underline; }
 .cards :is(h2, h3) a::after { content: ""; position: absolute; inset: 0; }
-.repo-card p, .intro { color: var(--muted); font-size: .92rem; }
+.repo-card p, .repo-card ol, .intro { color: var(--muted); font-size: .92rem; }
+.repo-card ol { margin: 0; padding-inline-start: 1.25rem; }
+.repo-card li + li { margin-top: .25rem; }
 .repo-card .metadata { font-size: .78rem; }
 .back { display: inline-block; margin-bottom: 1.35rem; font-size: .88rem; }
 .detail-head .intro { max-width: 62ch; margin-block: .65rem 1.35rem; }

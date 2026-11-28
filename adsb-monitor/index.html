@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ADS-B Feeder Monitor · Belligerently’s Apps</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/copy.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <a class="back" href="../">Belligerently’s Apps</a>
+    <header class="detail-head">
+      <h1>ADS-B Feeder Monitor</h1>
+      <p class="intro">Track aircraft stats, message rates, and the health of an adsb.im feeder from a Linux desktop app.</p>
+    </header>
+    <div class="details">
+      <section class="repo-card">
+        <h2>Arch Linux</h2>
+        <p>Install from the AUR with an AUR helper such as <code>yay</code>.</p>
+        <div class="command"><pre><code id="arch-install">yay -S adsb-monitor</code></pre><button class="copy" type="button" data-copy="arch-install" hidden>Copy</button></div>
+        <div class="links"><a href="https://aur.archlinux.org/packages/adsb-monitor">AUR package</a></div>
+      </section>
+      <section class="repo-card">
+        <h2>Run from source on Linux</h2>
+        <p>Requires Python 3.8 or newer, GTK4, and libadwaita.</p>
+        <p><strong>Ubuntu 24.04 or newer and compatible Debian releases</strong></p>
+        <div class="command"><pre><code id="apt-deps">sudo apt install python3-gi python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1</code></pre><button class="copy" type="button" data-copy="apt-deps" hidden>Copy</button></div>
+        <p><strong>Fedora</strong></p>
+        <div class="command"><pre><code id="fedora-deps">sudo dnf install python3-gobject gtk4 libadwaita</code></pre><button class="copy" type="button" data-copy="fedora-deps" hidden>Copy</button></div>
+        <p>After installing the dependencies, clone the project and launch it.</p>
+        <div class="command"><pre><code id="run-monitor">git clone https://github.com/Belligerently/adsb-monitor.git
+cd adsb-monitor
+python3 adsb_monitor.py</code></pre><button class="copy" type="button" data-copy="run-monitor" hidden>Copy</button></div>
+        <p>Open Settings in the app to enter your feeder URL and set the refresh interval.</p>
+      </section>
+      <section class="repo-card">
+        <h2>Downloads</h2>
+        <div class="links"><a href="https://github.com/Belligerently/adsb-monitor/archive/refs/tags/v1.0.0.tar.gz">v1.0.0 source archive</a>
+        <a href="https://github.com/Belligerently/adsb-monitor/releases/tag/v1.0.0">Release notes</a>
+        <a href="https://github.com/Belligerently/adsb-monitor">GitHub repository</a></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

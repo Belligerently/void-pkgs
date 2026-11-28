@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Diff Inbox · Void Packages</title>
+  <link rel="stylesheet" href="../assets/site.css">
+  <script src="../assets/copy.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><nav class="shell nav" aria-label="Main navigation">
+    <a class="brand" href="../"><span class="brand-mark" aria-hidden="true">▣</span> Void Packages</a>
+    <div class="nav-links"><a href="../#packages">Packages</a><a href="https://github.com/Belligerently/diff-inbox">GitHub ↗</a></div>
+  </nav></header>
+  <main class="shell">
+    <header class="detail-head">
+      <p class="eyebrow">Belligerently / diff-inbox</p>
+      <h1>Diff Inbox</h1>
+      <p class="intro">Review pull requests, read diffs, check CI, and merge across GitHub repositories from a native Linux desktop app.</p>
+    </header>
+    <div class="details">
+      <section class="repo-card">
+        <h2>Install on Void Linux</h2>
+        <p>Version 0.1.0_1 · AArch64 with glibc</p>
+        <div class="terminal"><div class="terminal-body">
+          <pre><code id="install-command">sudo xbps-install -S \
+  --repository=https://belligerently.github.io/void-pkgs/ \
+  diff-inbox</code></pre>
+          <button class="copy" type="button" data-copy="install-command" hidden>Copy</button>
+        </div></div>
+        <p><a href="../#install">Verify the signing fingerprint</a> before accepting the key on first install.</p>
+        <p>Run <code>diff-inbox</code> for the GitHub inbox or <code>diff-inbox --demo</code> for the local sample inbox. Install <code>github-cli</code> separately for browser sign-in.</p>
+      </section>
+      <section class="repo-card">
+        <h2>Downloads</h2>
+        <div class="links">
+          <a href="../diff-inbox-0.1.0_1.aarch64.xbps">AArch64 package</a>
+          <a href="../diff-inbox-0.1.0_1.aarch64.xbps.sig2">AArch64 signature</a>
+          <a href="../diff-inbox-0.1.0_1-source.tar.xz">Corresponding source and build recipe</a>
+        </div>
+        <p>GPL-3.0-only · Ruby and GTK3</p>
+      </section>
+      <section class="repo-card">
+        <h2>Bundled SmallPrimitives gems</h2>
+        <div class="links"><a href="../keyed-coalescer/">keyed_coalescer</a><a href="../byte-batcher/">byte_batcher</a></div>
+        <p>XBPS installs shared system dependencies through Void. The app package includes the pinned Ruby gems.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><a href="../">← Package catalog</a><a href="https://github.com/Belligerently/diff-inbox">Diff Inbox on GitHub ↗</a></footer>
+</body>
+</html>

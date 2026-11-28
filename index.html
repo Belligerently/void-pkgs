@@ -1,18 +1,73 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Belligerently’s Void packages</title>
-<main>
-  <h1>Belligerently’s Void packages</h1>
-  <p>Signed XBPS packages for Void Linux.</p>
-  <h2>Diff Inbox</h2>
-  <p>A native Linux inbox for reviewing GitHub pull requests. Version 0.1.0_1 is available for AArch64 with glibc.</p>
-  <pre><code>sudo xbps-install -S --repository=https://belligerently.github.io/void-pkgs/ diff-inbox
-diff-inbox --demo</code></pre>
-  <p>On first install, compare the fingerprint shown by XBPS with the one below before accepting the repository key.</p>
-  <p><code>05:40:c5:3d:10:68:9f:16:b3:11:2a:f7:1e:b4:b2:7f</code> (<a href="xbps-signing.pub.pem">RSA public key</a>)</p>
-  <p>To keep receiving updates through XBPS, save <a href="void-pkgs.conf">void-pkgs.conf</a> to <code>/etc/xbps.d/void-pkgs.conf</code>.</p>
-  <p><a href="diff-inbox-0.1.0_1.aarch64.xbps">XBPS package</a> · <a href="diff-inbox-0.1.0_1-source.tar.xz">Corresponding source and build recipe</a> · <a href="https://github.com/Belligerently/diff-inbox">Diff Inbox project</a></p>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Signed XBPS packages and pinned dependency sources for Void Linux.">
+  <title>Void Packages · Belligerently</title>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/copy.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">▣</span> Void Packages</a>
+      <div class="nav-links"><a href="#packages">Packages</a><a href="#install">Installation</a><a href="https://github.com/Belligerently/void-pkgs">GitHub ↗</a></div>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Belligerently / Void Linux</p>
+        <h1 id="page-title">Void packages.</h1>
+        <p class="intro">Install signed XBPS builds and find the exact sources they ship with.</p>
+        <a class="button" href="#packages">Browse packages <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="terminal">
+        <div class="terminal-bar"><span aria-hidden="true">● ● ●</span><span>Install Diff Inbox</span></div>
+        <div class="terminal-body">
+          <pre><code id="quick-install">sudo xbps-install -S \
+  --repository=https://belligerently.github.io/void-pkgs/ \
+  diff-inbox</code></pre>
+          <button class="copy" type="button" data-copy="quick-install" hidden>Copy</button>
+          <p><span aria-hidden="true">$</span> diff-inbox --demo</p>
+        </div>
+      </div>
+    </section>
+    <section class="catalog" id="packages" aria-labelledby="packages-title">
+      <div class="section-head"><h2 id="packages-title">Package catalog</h2><span class="section-note">Signed XBPS</span></div>
+      <div class="cards">
+        <article class="repo-card">
+          <div class="repo-heading"><h3><span class="repo-icon" aria-hidden="true"></span><a href="diff-inbox/">diff-inbox</a></h3><span class="tag">Package</span></div>
+          <p>A native desktop inbox for reviewing and merging pull requests across GitHub repositories.</p>
+          <div class="repo-meta"><span><i class="dot"></i> Ruby</span><span>GPL-3.0-only</span><span>AArch64 · glibc</span></div>
+          <a class="card-link" href="diff-inbox/">Install and download <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="catalog" aria-labelledby="dependencies-title">
+      <div class="section-head"><h2 id="dependencies-title">Bundled dependencies</h2><span class="section-note">Pinned source</span></div>
+      <div class="cards">
+        <article class="repo-card">
+          <div class="repo-heading"><h3><span class="repo-icon" aria-hidden="true"></span><a href="keyed-coalescer/">keyed_coalescer</a></h3><span class="tag">Ruby gem</span></div>
+          <p>Shares the result of overlapping GitHub requests for the same key.</p>
+          <div class="repo-meta"><span><i class="dot"></i> Ruby</span><span>MIT</span><code>0e8e86a5a7d2</code></div>
+          <a class="card-link" href="keyed-coalescer/">View source <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="repo-card">
+          <div class="repo-heading"><h3><span class="repo-icon" aria-hidden="true"></span><a href="byte-batcher/">byte_batcher</a></h3><span class="tag">Ruby gem</span></div>
+          <p>Keeps each exported review bundle within its byte limit.</p>
+          <div class="repo-meta"><span><i class="dot"></i> Ruby</span><span>MIT</span><code>51cc4c97f7b5</code></div>
+          <a class="card-link" href="byte-batcher/">View source <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="install-panel" id="install" aria-labelledby="install-title">
+      <div><h2 id="install-title">Verify the repository key</h2><p>Compare this fingerprint with the one XBPS shows on first install before accepting the key.</p></div>
+      <div><code class="fingerprint">05:40:c5:3d:10:68:9f:16:b3:11:2a:f7:1e:b4:b2:7f</code>
+      <div class="links"><a href="xbps-signing.pub.pem">Public key</a><a href="void-pkgs.conf">XBPS configuration</a></div></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Belligerently’s Void packages</span><a href="https://github.com/Belligerently/void-pkgs">Repository on GitHub ↗</a></footer>
+</body>
 </html>

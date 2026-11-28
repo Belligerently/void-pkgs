@@ -1,6 +1,6 @@
 # Void packages by Belligerently
 
-This repository publishes signed XBPS packages for Void Linux. See the [package index and installation instructions](https://belligerently.github.io/void-pkgs/).
+This repository publishes signed XBPS packages for Void Linux. See the [package catalog and installation instructions](https://repo.belligerently.dev/).
 
 The XBPS signing key fingerprint is `05:40:c5:3d:10:68:9f:16:b3:11:2a:f7:1e:b4:b2:7f`. The [public key](xbps-signing.pub.pem) is available here.
 
